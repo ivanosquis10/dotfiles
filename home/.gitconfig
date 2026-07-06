@@ -1,0 +1,29 @@
+# This is Git's per-user configuration file.
+# Need to be checked first
+[user]
+	name = Your Name
+	email = your@email.com
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[core]
+	pager = delta
+[interactive]
+	diffFilter = delta --color-only
+[delta]
+	navigate = true
+	dark = true
+	line-numbers = true
+	side-by-side = false
+[merge]
+	conflictstyle = diff3
+[diff]
+	colorMoved = default
+[pull]
+	rebase = true
+[rebase]
+	autoStash = true
+[credential]
+	helper = store

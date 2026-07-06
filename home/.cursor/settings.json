@@ -1,0 +1,141 @@
+{
+	"workbench.colorTheme": "Aura Dark",
+	"symbols.hidesExplorerArrows": false,
+	"files.associations": {
+		".env*": "dotenv",
+		"*.css": "tailwindcss"
+	},
+	"editor.tokenColorCustomizations": {
+		"[*Light*]": {
+			"textMateRules": [
+				{
+					"scope": "ref.matchtext",
+					"settings": {
+						"foreground": "#000"
+					}
+				}
+			]
+		},
+		"[*Dark*]": {
+			"textMateRules": [
+				{
+					"scope": "ref.matchtext",
+					"settings": {
+						"foreground": "#fff"
+					}
+				}
+			]
+		},
+		"textMateRules": []
+	},
+	"totalTypeScript.hideAllTips": false,
+	"workbench.iconTheme": "flow-deep",
+	"explorer.confirmDelete": false,
+	"editor.minimap.enabled": false,
+	"totalTypeScript.hideBasicTips": true,
+	"editor.autoClosingBrackets": "always",
+	"editor.autoClosingComments": "always",
+	"editor.bracketPairColorization.independentColorPoolPerBracketType": true,
+	"editor.codeActionsOnSave": {},
+	"editor.fontLigatures": true,
+	"editor.fontFamily": "JetBrains Mono, 'FiraCode Nerd Font'",
+	"[javascriptreact]": {
+		"editor.defaultFormatter": "vscode.typescript-language-features",
+	},
+	"editor.fontWeight": "normal",
+	"prettier.semi": false,
+	"settingsSync.ignoredExtensions": [
+		"damms005.devdb",
+		"svelte.svelte-vscode",
+		"angular.ng-template",
+		"danielsanmedium.dscodegpt",
+	],
+	"prisma.showPrismaDataPlatformNotification": false,
+	"emmet.preferences": {},
+	"security.workspace.trust.untrustedFiles": "open",
+	"[typescriptreact]": {
+		"editor.defaultFormatter": "oxc.oxc-vscode",
+	},
+	"editor.defaultFormatter": "biomejs.biome",
+	"editor.formatOnSave": true,
+	"terminal.integrated.enableMultiLinePasteWarning": false,
+	"totalTypeScript.hiddenTips": [
+		"passing-generics-to-types",
+		"typeof",
+		"non-null-expression",
+		"record-utility-type",
+		"keyof",
+		"as-const",
+		"as-const-on-object",
+		"returntype-utility-type",
+		"readonly-utility-type",
+		"awaited-utility-type",
+		"pick-utility-type",
+		"in-operator-narrowing",
+		"never-keyword",
+		"omit-utility-type",
+		"generic-slots-in-functions",
+		"partial-utility-type",
+	],
+	"dotenv.enableAutocloaking": false,
+	"git.confirmSync": false,
+	"gitlens.views.branches.branches.layout": "list",
+	"explorer.confirmDragAndDrop": false,
+	"explorer.fileNesting.patterns": {
+		"*.ts": "${capture}.js",
+		"*.js": "${capture}.js.map, ${capture}.min.js, ${capture}.d.ts",
+		"*.jsx": "${capture}.js",
+		"*.tsx": "${capture}.ts",
+		"tsconfig.json": "tsconfig.*.json",
+		"package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml, bun.lockb",
+		"*.sqlite": "${capture}.${extname}-*",
+		"*.db": "${capture}.${extname}-*",
+		"*.sqlite3": "${capture}.${extname}-*",
+		"*.db3": "${capture}.${extname}-*",
+		"*.sdb": "${capture}.${extname}-*",
+		"*.s3db": "${capture}.${extname}-*",
+	},
+	"workbench.productIconTheme": "macos-modern",
+	"eslint.codeActionsOnSave.rules": null,
+	"files.eol": "\n",
+	"javascript.updateImportsOnFileMove.enabled": "always",
+	"typescript.updateImportsOnFileMove.enabled": "always",
+	"git.blame.editorDecoration.enabled": true,
+	"vsicons.dontShowNewVersionMessage": true,
+	"terminal.integrated.env.windows": {},
+	"console-ninja.featureSet": "Community",
+	"cursor.composer.shouldChimeAfterChatFinishes": true,
+	"workbench.activityBar.orientation": "vertical",
+	"explorer.compactFolders": false,
+	"[json]": {
+		"editor.defaultFormatter": "oxc.oxc-vscode",
+	},
+	"[typescript]": {
+		"editor.defaultFormatter": "biomejs.biome",
+	},
+	"explorer.confirmPasteNative": false,
+	"cursor.composer.shouldAutoAcceptDiffs": false,
+	"conventionalCommits.showNewVersionNotes": false,
+	"gitlens.ai.generateCommitMessage.customInstructions": "always in english",
+	"github.copilot.enable": {
+		"*": false,
+		"plaintext": false,
+		"markdown": false,
+		"scminput": false,
+	},
+	"redhat.telemetry.enabled": true,
+	"gitlens.currentLine.enabled": false,
+	"workbench.editor.enablePreview": false,
+	"claudeCode.selectedModel": "default",
+	"window.autoDetectColorScheme": false,
+	"[tailwindcss]": {
+		"editor.defaultFormatter": "oxc.oxc-vscode",
+	},
+	"[jsonc]": {
+		"editor.defaultFormatter": "oxc.oxc-vscode",
+	},
+	"[go]": {
+		"editor.defaultFormatter": "golang.go",
+	},
+	"window.menuBarVisibility": "compact",
+}

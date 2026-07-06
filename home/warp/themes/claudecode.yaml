@@ -1,0 +1,26 @@
+---
+name: Anthropic Claude Dark
+accent: "#DA7756"
+background: "#1B1A19"
+foreground: "#F0EBE6"
+details: darker
+border: "#2D2A28"
+terminal_colors:
+  normal:
+    black: "#302D2B"
+    red: "#D9655B"
+    green: "#709B81"
+    yellow: "#DDA75F"
+    blue: "#6E8CA8"
+    magenta: "#B0839E"
+    cyan: "#6EA6A6"
+    white: "#C4C0BD"
+  bright:
+    black: "#524D4A"
+    red: "#E57E75"
+    green: "#85B297"
+    yellow: "#EDB872"
+    blue: "#85A3C0"
+    magenta: "#C699B5"
+    cyan: "#86BEBE"
+    white: "#F0EBE6"
