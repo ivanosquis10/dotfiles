@@ -28,6 +28,7 @@ function ga { git add @args }
 function gaa { git add . }
 function gcm { git commit -m @args }
 function gp { git push }
+funcntion gpl { git pull }
 function gco { git checkout @args }
 function gcb { git checkout -b @args }
 function gbd { git branch -d @args }
